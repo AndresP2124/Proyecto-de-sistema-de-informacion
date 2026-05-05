@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Forms\AsistenciaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CalendarioTareasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DetalleTareasDiaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\EmpleadoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\NominaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginRestrictivoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

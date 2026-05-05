@@ -1,0 +1,195 @@
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.exe
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.deps.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.runtimeconfig.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfoInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfo.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\Gimnasio.1B9824BA.Up2Date
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\refint\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.genruntimeconfig.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\ref\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\bin\Debug\net8.0-windows\FormPrincipal.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.FormPrincipal.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Properties.Resources.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.EmpleadoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.AsistenciaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.exe
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\FormPrincipal.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.deps.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.runtimeconfig.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.FormPrincipal.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.AsistenciaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.EmpleadoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Properties.Resources.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfoInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfo.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\Gimnasio.1B9824BA.Up2Date
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\refint\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.genruntimeconfig.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\ref\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.CalendarioTareasForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados - copia\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.PagoEmpleadosForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.exe
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\FormPrincipal.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.deps.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.runtimeconfig.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.FormPrincipal.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.AsistenciaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.CalendarioTareasForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.EmpleadoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.PagoEmpleadosForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Properties.Resources.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfoInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfo.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\Gimnasio.1B9824BA.Up2Date
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\refint\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.genruntimeconfig.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\ref\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 02\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginRestrictivoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.exe
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\FormPrincipal.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.deps.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.runtimeconfig.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.FormPrincipal.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.AsistenciaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.CalendarioTareasForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.EmpleadoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginRestrictivoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Properties.Resources.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfoInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfo.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\Gimnasio.1B9824BA.Up2Date
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\refint\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.genruntimeconfig.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\ref\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DPFP.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.NominaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.home.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.DetalleTareasDiaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.exe
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\FormPrincipal.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.deps.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.runtimeconfig.json
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\DPFP.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.FormPrincipal.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.AsistenciaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.CalendarioTareasForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.DetalleTareasDiaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.EmpleadoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.home.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Forms.NominaForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.LoginRestrictivoForm.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.Properties.Resources.resources
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfoInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.AssemblyInfo.cs
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\Gimnasio.1B9824BA.Up2Date
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\refint\GimnasioAtlasGestionEmpleados.dll
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.pdb
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\GimnasioAtlasGestionEmpleados.genruntimeconfig.cache
+C:\Users\sendr\OneDrive\Escritorio\Cesar\Nueva carpeta\base de datosAtlas\GimnasioAtlasGestionEmpleados 03\obj\Debug\net8.0-windows\ref\GimnasioAtlasGestionEmpleados.dll
